@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Notes Backup</string>
+    <string name="back_up_now">Back up now</string>
+    <string name="status_not_started">Status: Not started</string>
+</resources>
